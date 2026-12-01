@@ -1,0 +1,126 @@
+# Candidate-specific search settings. Keep personal contact details in AutoJob's
+# local CV/document store only. This file is safe to keep in a public fork.
+candidate:
+  cv_source: "Upload the user's latest CV locally in AutoJob; never commit it here."
+  location: "Karachi, Pakistan"
+  experience_claim_in_cv: "over 3.5 years"
+  experience_verification:
+    status: "needs_review"
+    reason: "The CV lists roles from Aug 2024 onward, which does not substantiate 3.5 years as of Dec 2026."
+    rule: "Do not state a numeric total-years claim in applications until verified."
+  employment_status:
+    status: "needs_review"
+    reason: "The CV lists Resolute Digital as Mar 2025–Present; earlier user-provided context said unemployed."
+    rule: "Use exact role dates only after the user confirms current status. Do not claim currently employed or unemployed based on conflicting records."
+  education:
+    - "Associate Degree Program (ADP), Accounting & Finance — Iqra University (2026–Present, as shown on CV)"
+    - "Undergraduate Diploma in Software Engineering — NED University, Karachi (Completed 2024)"
+    - "Full Stack Web Development Certification — Web Developers Academy, Karachi (Completed 2022)"
+    - "Intermediate in Commerce — S.M. College, Karachi Board (2022)"
+    - "Matriculation in Science — Creek View Academy, Karachi Board (2020)"
+  skills:
+    - WordPress
+    - WooCommerce
+    - Elementor Pro
+    - WPBakery
+    - Figma-to-WordPress conversion
+    - Theme and plugin customization
+    - Responsive HTML5/CSS3
+    - Basic PHP
+    - MySQL
+    - phpMyAdmin
+    - Wordfence
+    - reCAPTCHA
+    - Admin URL customization
+    - Website performance optimization
+    - Image compression
+    - Lazy loading
+    - UpdraftPlus backups
+    - IT support
+    - System maintenance
+    - Software troubleshooting
+  do_not_claim_without_evidence:
+    - HubSpot
+    - Paid advertising / PPC
+    - Social media marketing
+    - Advanced technical SEO
+    - Shopify professional experience
+    - Any unlisted programming framework or certification
+
+search:
+  roles:
+    - WordPress Developer
+    - WordPress Website Developer
+    - Elementor Developer
+    - WooCommerce Developer
+    - Junior Web Developer
+    - Frontend Developer
+    - Junior Shopify Developer
+  locations:
+    - "Karachi, Pakistan"
+    - "Remote — only when the employer accepts applicants located in Pakistan"
+  work_modes:
+    - "On-site in Karachi"
+    - "Hybrid in Karachi"
+    - "Remote from Pakistan"
+  employment_types:
+    - Full-time
+    - Contract
+    - Part-time
+    - Freelance only when the listing itself is a legitimate project/contract opportunity
+  recency_days: 7
+  sources:
+    - LinkedIn
+    - Indeed
+    - Company career pages
+    - Workable
+    - FreeHire
+    - We Work Remotely
+    - Himalayas
+    - Other reputable sources already supported by AutoJob
+  exclude:
+    - Senior, Lead, Principal, Staff, Architect, or Manager roles requiring substantially more experience
+    - Marketing-only roles
+    - Paid ads / PPC roles
+    - HubSpot-specialist roles
+    - SEO-specialist roles
+    - Roles requiring relocation outside Pakistan unless relocation is explicitly offered and accepted
+    - Remote roles that exclude Pakistan or require local work authorization the candidate does not have
+
+ranking:
+  minimum_match_score_for_auto_apply: 80
+  priorities:
+    direct_wordpress_elementor_woocommerce_fit: 35
+    responsibilities_match: 25
+    location_and_work_mode_fit: 20
+    seniority_and_experience_fit: 15
+    compensation_information: 5
+  hard_rules:
+    - "Must be eligible to work from Karachi, Pakistan, for remote roles."
+    - "On-site or hybrid roles must be in Karachi unless the user later changes this."
+    - "Role must be a genuine match for WordPress, Elementor, WooCommerce, or junior web/frontend development."
+    - "Do not apply where a mandatory requirement conflicts with verified candidate facts."
+
+application_policy:
+  mode: "automatic only for fully supported, truthful applications scoring at least 80/100"
+  duplicate_check: true
+  use_latest_local_cv: true
+  tailor_cover_letter_per_role: true
+  recruiter_outreach: "prepare drafts only; never send automatically"
+  opt_in_to_marketing: false
+  opt_in_to_talent_pool: false
+  demographic_questions: "skip when optional; never infer or guess"
+  stop_and_request_user_action_if:
+    - CAPTCHA, MFA, 2FA, identity verification, or other access challenge appears
+    - Any mandatory answer is missing, ambiguous, or conflicts with the CV
+    - A numeric experience claim is required before the 3.5-year discrepancy is resolved
+    - Current-employment status is required before the status discrepancy is resolved
+    - Salary expectation is mandatory (no salary floor or expectation has been provided)
+    - Work authorization, visa, sponsorship, relocation, notice period, start date, or language level is unknown
+    - A legal declaration, consent, payment, or unusual account creation is required
+    - Submission result is uncertain; never click submit twice
+  never:
+    - Invent qualifications, dates, experience, salary, availability, language levels, work authorization, or references
+    - Bypass site protections or terms
+    - Send recruiter messages or connection requests without approval
+    - Submit an application when a hard requirement is not met
